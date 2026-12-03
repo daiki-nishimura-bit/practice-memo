@@ -1,14 +1,17 @@
 package com.example;
 
 import javafx.fxml.FXML;
+import javafx.geometry.Insets;
+import javafx.geometry.Pos;
 import javafx.scene.control.TextField;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.io.IOException;
-import javafx.scene.control.TextArea;
 import javafx.stage.Stage;
 import javafx.scene.Scene;
+import javafx.scene.control.Label;
+
 
 public class MainController {
 
@@ -63,12 +66,15 @@ public class MainController {
 
             memoStage = new Stage();
 
-            TextArea textArea = new TextArea();
-            textArea.setText(memo);
-            textArea.setEditable(false);
-            textArea.setStyle("-fx-font-size: 30px;");
+            Label label = new Label(memo);
+            label.setText(memo);
+            label.setStyle("-fx-font-size: 30px;");
+            label.setPadding(new Insets(15));
 
-            memoStage.setScene(new Scene(textArea, 500, 400));
+            memoStage.setScene(new Scene(label));
+            memoStage.sizeToScene();
+            label.setAlignment(Pos.CENTER);
+            memoStage.setMinWidth(300);
 
             memoStage.setTitle("保存したメモ");
             memoStage.show();
