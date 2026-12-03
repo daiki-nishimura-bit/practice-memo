@@ -22,7 +22,7 @@
                 <mxCell id="UcoJhLjfE6o83FiUjeeA-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;一件だけ&lt;br&gt;　　保存できる" vertex="1">
                     <mxGeometry height="60" width="120" x="-1340" y="310" as="geometry"/>
                 </mxCell>
-                <mxCell id="UcoJhLjfE6o83FiUjeeA-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="実際に画面上に表示する" vertex="1">
+                <mxCell id="UcoJhLjfE6o83FiUjeeA-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;実際に画面上に表示する" vertex="1">
                     <mxGeometry height="60" width="120" x="-860" y="310" as="geometry"/>
                 </mxCell>
                 <mxCell id="UcoJhLjfE6o83FiUjeeA-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="メモを取る" vertex="1">
@@ -70,7 +70,7 @@
                 <mxCell id="UcoJhLjfE6o83FiUjeeA-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="メモの整理" vertex="1">
                     <mxGeometry height="60" width="120" x="-690" y="140" as="geometry"/>
                 </mxCell>
-                <mxCell id="UcoJhLjfE6o83FiUjeeA-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="メモを削除する" vertex="1">
+                <mxCell id="UcoJhLjfE6o83FiUjeeA-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;メモを削除する" vertex="1">
                     <mxGeometry height="60" width="120" x="-690" y="310" as="geometry"/>
                 </mxCell>
             </root>
