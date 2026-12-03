@@ -37,35 +37,46 @@ public class MainController {
     private void deleteText() {
 
         try {
-            Files.delete(Path.of("note.txt"));
+            Files.deleteIfExists(Path.of("note.txt"));
+
+            textField.clear();
 
             System.out.println("削除しました！");
 
         } catch (IOException e) {
             e.printStackTrace();
+            return;
         }
+
+            if (memoStage != null) {
+                memoStage.close();
+                memoStage = null;
+            }
     }
     @FXML
     private void showMemo() {
+
         try {
             String memo = Files.readString(
                 Path.of("note.txt")
             );
 
-            Stage stage = new Stage();
+            memoStage = new Stage();
 
             TextArea textArea = new TextArea();
             textArea.setText(memo);
             textArea.setEditable(false);
             textArea.setStyle("-fx-font-size: 30px;");
 
-            stage.setScene(new Scene(textArea, 500, 400));
+            memoStage.setScene(new Scene(textArea, 500, 400));
 
-            stage.setTitle("保存したメモ");
-            stage.show();
+            memoStage.setTitle("保存したメモ");
+            memoStage.show();
 
         } catch (IOException e) {
             e.printStackTrace();
         }
     }
+
+    private Stage memoStage;
 }
