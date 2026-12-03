@@ -57,8 +57,9 @@ public class MainController {
             TextArea textArea = new TextArea();
             textArea.setText(memo);
             textArea.setEditable(false);
+            textArea.setStyle("-fx-font-size: 30px;");
 
-            stage.setScene(new Scene(textArea, 300, 200));
+            stage.setScene(new Scene(textArea, 500, 400));
 
             stage.setTitle("保存したメモ");
             stage.show();
