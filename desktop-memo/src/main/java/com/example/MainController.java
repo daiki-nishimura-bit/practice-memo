@@ -4,6 +4,7 @@ import javafx.fxml.FXML;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.TextArea;
+import javafx.scene.layout.StackPane;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -74,7 +75,12 @@ public class MainController {
             label.setAlignment(Pos.CENTER);
             label.setMaxWidth(Double.MAX_VALUE);
 
-            memoStage.setScene(new Scene(label));
+            StackPane root = new StackPane(label);
+
+            root.setPrefWidth(300);
+            root.setMinWidth(300);
+
+            memoStage.setScene(new Scene(root));
             memoStage.sizeToScene();
             memoStage.setMinWidth(300);
 
