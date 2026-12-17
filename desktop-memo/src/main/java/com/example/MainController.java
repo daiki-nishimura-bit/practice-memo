@@ -20,6 +20,9 @@ public class MainController {
     private TextArea textField;
 
     @FXML
+    private Label statusLabel;
+
+    @FXML
     private void saveText() {
         String text = textField.getText();
 
@@ -29,9 +32,12 @@ public class MainController {
                 text
             );
 
+            statusLabel.setText("保存しました！");
+
             System.out.println("保存しました！");
 
         } catch (IOException e) {
+            statusLabel.setText("保存に失敗しました。");
             e.printStackTrace();
         }
 
